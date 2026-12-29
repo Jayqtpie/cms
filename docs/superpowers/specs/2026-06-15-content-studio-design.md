@@ -444,7 +444,7 @@ If the CMS is unreachable, the element's existing content serves as the default 
 
 ## `/cms` Skill
 
-A Claude Code skill at `C:\Users\jay_p\.claude\skills\cms.md`, invoked with `/cms`.
+A Claude Code skill at `~/.claude/skills/cms.md`, invoked with `/cms`.
 
 When triggered in a Next.js site's working directory, it:
 
@@ -470,5 +470,5 @@ When triggered in a Next.js site's working directory, it:
 ## Deliverables
 
 1. `website-cms/` — the full CMS package (engine + editor + server)
-2. `C:\Users\jay_p\.claude\skills\cms.md` — the `/cms` Claude Code skill
+2. `~/.claude/skills/cms.md` — the `/cms` Claude Code skill
 3. This spec document

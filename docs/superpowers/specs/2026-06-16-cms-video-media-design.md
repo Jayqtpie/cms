@@ -151,7 +151,7 @@ All existing tests stay green. Follow the project's existing test style.
 - `src/editor/components/Editor.tsx` — dispatch `case 'video'`.
 - `src/server/routes/uploads.ts` — size env + MIME `fileFilter`.
 - `tests/...` — engine, server, editor, E2E fixture additions.
-- `C:\Users\jay_p\.claude\skills\cms\SKILL.md` — annotation guidance for video/images.
+- `~/.claude/skills/cms/SKILL.md` — annotation guidance for video/images.
 - `.env.example` — document `CMS_UPLOAD_MAX_MB`.
 - (smoke only, uncommitted-as-feature) `fitness-camp-v4/components/Hero.tsx`.
 

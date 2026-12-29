@@ -2864,9 +2864,9 @@ Goal: a skill file that, when invoked in a Next.js site, detects the site, scaff
 ### Task 4.1: Write the `/cms` skill
 
 **Files:**
-- Create: `C:\Users\jay_p\.claude\skills\cms.md`
+- Create: `~/.claude/skills/cms.md`
 
-- [ ] **Step 1: Create the skill file `C:\Users\jay_p\.claude\skills\cms.md`**
+- [ ] **Step 1: Create the skill file `~/.claude/skills/cms.md`**
 
 ````markdown
 ---
@@ -2966,7 +2966,7 @@ End with: "Review these fields, then deploy the CMS for siteId `<id>` and set it
 
 - [ ] **Step 2: Verify the file exists and is non-empty**
 
-Run: `ls -l "/c/Users/jay_p/.claude/skills/cms.md" && wc -l "/c/Users/jay_p/.claude/skills/cms.md"`
+Run: `ls -l "$HOME/.claude/skills/cms.md" && wc -l "$HOME/.claude/skills/cms.md"`
 Expected: file listed, line count > 60.
 
 - [ ] **Step 3: Commit** (skill lives outside the repo, so this commit only records the deliverable note)
@@ -2976,7 +2976,7 @@ git add docs/superpowers/plans/2026-06-15-content-studio.md
 git commit -m "docs: note /cms skill deliverable in plan"
 ```
 
-> Note: `C:\Users\jay_p\.claude\skills\cms.md` is outside the `website-cms` git repo and is not version-controlled by it. That's expected — the skill is a machine-local Claude Code asset, listed in the spec's Deliverables.
+> Note: `~/.claude/skills/cms.md` is outside the `website-cms` git repo and is not version-controlled by it. That's expected — the skill is a machine-local Claude Code asset, listed in the spec's Deliverables.
 
 ---
 
@@ -3213,5 +3213,5 @@ git commit -m "chore: content studio v1 complete — all gates green"
 
 **Plan complete and saved to `docs/superpowers/plans/2026-06-15-content-studio.md`.**
 
-> **Phase 4 deliverable produced:** the `/cms` integration skill was written to `C:\Users\jay_p\.claude\skills\cms.md` (machine-local Claude Code asset, not version-controlled here). 93 lines, all six steps present.
+> **Phase 4 deliverable produced:** the `/cms` integration skill was written to `~/.claude/skills/cms.md` (machine-local Claude Code asset, not version-controlled here). 93 lines, all six steps present.
 ````

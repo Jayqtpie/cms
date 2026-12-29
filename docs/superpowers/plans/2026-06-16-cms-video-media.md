@@ -30,7 +30,7 @@
 | `tests/e2e/fixtures/site/index.html` | Add a video field to the demo site | Modify |
 | `tests/e2e/content-studio.spec.ts` | E2E: set video URL → preview embed → publish | Modify |
 | `.env.example` | Document `CMS_UPLOAD_MAX_MB` | Modify |
-| `C:\Users\jay_p\.claude\skills\cms\SKILL.md` | Teach the skill to annotate video + background-image media | Modify |
+| `~/.claude/skills/cms/SKILL.md` | Teach the skill to annotate video + background-image media | Modify |
 | `../website-build/fitness-camp-v4/components/Hero.tsx` | Disposable smoke wiring | Modify (sandbox) |
 
 **Branch first.** This work targets a feature branch (e.g. `cms-video`), not `master`.
@@ -1084,7 +1084,7 @@ git commit -m "test(e2e): video URL → preview embed → publish persists"
 ### Task 11: Teach the `/cms` skill to annotate media
 
 **Files:**
-- Modify: `C:\Users\jay_p\.claude\skills\cms\SKILL.md`
+- Modify: `~/.claude/skills/cms/SKILL.md`
 
 - [ ] **Step 1: Update the `data-cms-type` rule line (Step 4 "Rules")**
 
@@ -1152,7 +1152,7 @@ Run: `npx tsc --noEmit` is not applicable (markdown). Re-read the file and confi
 - [ ] **Step 5: Commit**
 
 ```bash
-git add "C:\Users\jay_p\.claude\skills\cms\SKILL.md"
+git add "$HOME/.claude/skills/cms/SKILL.md"
 git commit -m "docs(cms-skill): annotate video wrappers and background-image media"
 ```
 
